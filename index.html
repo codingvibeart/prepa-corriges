@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corrigés concours scientifiques</title>
+  <meta
+    name="description"
+    content="Page d'accueil statique avec moteur de recherche temps réel et navigation par filière pour consulter des corrigés de concours."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container hero">
+      <div>
+        <p class="eyebrow">Accueil des corrigés</p>
+        <h1>Trouver un corrigé de concours en quelques secondes</h1>
+        <p class="intro">
+          Recherche rapide par mot-clé ou navigation manuelle par filière puis par concours.
+          Le tout en statique, sans backend, avec une structure simple à faire évoluer.
+        </p>
+      </div>
+
+      <section class="search-panel" aria-labelledby="search-title">
+        <div>
+          <h2 id="search-title">Moteur de recherche</h2>
+          <p>
+            Tape une filière, une matière, un concours ou une année.
+          </p>
+        </div>
+
+        <div class="search-box">
+          <label class="search-label" for="search-input">Rechercher un corrigé</label>
+
+          <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+
+          <input
+            id="search-input"
+            class="search-input"
+            type="search"
+            placeholder="Ex : MP maths 2023, physique centrale, PSI..."
+            autocomplete="off"
+            spellcheck="false"
+            aria-describedby="search-help"
+          />
+        </div>
+
+        <div class="search-meta">
+          <p id="search-help" class="search-hint">
+            Les résultats se filtrent instantanément dès la saisie.
+          </p>
+          <span id="result-count" class="result-count">8 résultats</span>
+        </div>
+      </section>
+
+      <!-- EMPLACEMENT PUB GOOGLE ADSENSE :
+           Colle ici plus tard ton code de bannière horizontale accueil. -->
+      <div class="adsense-home" aria-label="Emplacement publicitaire accueil">
+        Emplacement publicitaire horizontal (AdSense Accueil)
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu" class="container section-stack">
+    <section class="results-panel" aria-labelledby="results-title">
+      <h2 id="results-title">Résultats disponibles</h2>
+
+      <ul id="results-list" class="results-list">
+        <li class="results-item" data-search="centrale supelec physique mp 2023 mecanique ondes thermique">
+          <a class="result-link" href="corriges/centrale-supelec/physique/mp/2023.html">
+            <span class="result-title">Centrale-Supélec — Physique — MP — 2023</span>
+            <span class="result-meta">Concours Centrale-Supélec • Filière MP • Sujet de physique</span>
+          </a>
+        </li>
+
+        <li class="results-item" data-search="mines ponts maths 1 pc 2022 analyse algebre">
+          <a class="result-link" href="corriges/mines-ponts/maths-1/pc/2022.html">
+            <span class="result-title">Mines-Ponts — Maths 1 — PC — 2022</span>
+            <span class="result-meta">Concours Mines-Ponts • Filière PC • Sujet de maths 1</span>
+          </a>
+        </li>
+
+        <li class="results-item" data-search="x ens physique psi 2021 electromagnetisme mecanique">
+          <a class="result-link" href="corriges/x-ens/physique/psi/2021.html">
+            <span class="result-title">X-ENS — Physique — PSI — 2021</span>
+            <span class="result-meta">Concours X-ENS • Filière PSI • Sujet de physique</span>
+          </a>
+        </li>
+
+        <li class="results-item" data-search="ccinp maths pt 2024 probabilites analyse">
+          <a class="result-link" href="corriges/ccinp/maths/pt/2024.html">
+            <span class="result-title">CCINP — Maths — PT — 2024</span>
+            <span class="result-meta">Concours CCINP • Filière PT • Sujet de mathématiques</span>
+          </a>
+        </li>
+
+        <li class="results-item" data-search="centrale supelec maths 2 mp 2021 algebre">
+          <a class="result-link" href="corriges/centrale-supelec/maths-2/mp/2021.html">
+            <span class="result-title">Centrale-Supélec — Maths 2 — MP — 2021</span>
+            <span class="result-meta">Concours Centrale-Supélec • Filière MP • Sujet de maths 2</span>
+          </a>
+        </li>
+
+        <li class="results-item" data-search="mines ponts physique pc 2023 chimie physique">
+          <a class="result-link" href="corriges/mines-ponts/physique/pc/2023.html">
+            <span class="result-title">Mines-Ponts — Physique — PC — 2023</span>
+            <span class="result-meta">Concours Mines-Ponts • Filière PC • Sujet de physique</span>
+          </a>
+        </li>
+
+        <li class="results-item" data-search="ccinp sciences industrielles psi 2022 si automatique">
+          <a class="result-link" href="corriges/ccinp/si/psi/2022.html">
+            <span class="result-title">CCINP — Sciences Industrielles — PSI — 2022</span>
+            <span class="result-meta">Concours CCINP • Filière PSI • SI / automatique</span>
+          </a>
+        </li>
+
+        <li class="results-item" data-search="e3a physique chimie pc 2021 e3a polytech">
+          <a class="result-link" href="corriges/e3a-polytech/physique-chimie/pc/2021.html">
+            <span class="result-title">e3a-Polytech — Physique-Chimie — PC — 2021</span>
+            <span class="result-meta">Concours e3a-Polytech • Filière PC • Physique-Chimie</span>
+          </a>
+        </li>
+      </ul>
+
+      <div id="empty-state" class="empty-state" role="status" aria-live="polite">
+        Aucun corrigé factice ne correspond à cette recherche.
+      </div>
+    </section>
+
+    <section class="tree-panel" aria-labelledby="browse-title">
+      <h2 id="browse-title">Navigation par filière</h2>
+
+      <nav aria-label="Accès direct aux filières">
+        <ul class="tile-links">
+          <li>
+            <a class="tile-link" href="#filiere-mp">
+              <span>MP</span>
+              <span class="tile-badge">4 concours</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile-link" href="#filiere-pc">
+              <span>PC</span>
+              <span class="tile-badge">4 concours</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile-link" href="#filiere-psi">
+              <span>PSI</span>
+              <span class="tile-badge">3 concours</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile-link" href="#filiere-pt">
+              <span>PT</span>
+              <span class="tile-badge">2 concours</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="tree-grid">
+        <nav id="filiere-mp" class="branch-card" aria-label="Filière MP">
+          <div class="branch-head">
+            <h3>MP</h3>
+            <span class="branch-label">Maths / Physique</span>
+          </div>
+          <ul class="branch-links">
+            <li><a href="concours/mp/centrale-supelec.html">Centrale-Supélec</a></li>
+            <li><a href="concours/mp/mines-ponts.html">Mines-Ponts</a></li>
+            <li><a href="concours/mp/x-ens.html">X-ENS</a></li>
+            <li><a href="concours/mp/ccinp.html">CCINP</a></li>
+          </ul>
+        </nav>
+
+        <nav id="filiere-pc" class="branch-card" aria-label="Filière PC">
+          <div class="branch-head">
+            <h3>PC</h3>
+            <span class="branch-label">Maths / Physique / Chimie</span>
+          </div>
+          <ul class="branch-links">
+            <li><a href="concours/pc/centrale-supelec.html">Centrale-Supélec</a></li>
+            <li><a href="concours/pc/mines-ponts.html">Mines-Ponts</a></li>
+            <li><a href="concours/pc/ccinp.html">CCINP</a></li>
+            <li><a href="concours/pc/e3a-polytech.html">e3a-Polytech</a></li>
+          </ul>
+        </nav>
+
+        <nav id="filiere-psi" class="branch-card" aria-label="Filière PSI">
+          <div class="branch-head">
+            <h3>PSI</h3>
+            <span class="branch-label">Physique / SI</span>
+          </div>
+          <ul class="branch-links">
+            <li><a href="concours/psi/x-ens.html">X-ENS</a></li>
+            <li><a href="concours/psi/centrale-supelec.html">Centrale-Supélec</a></li>
+            <li><a href="concours/psi/ccinp.html">CCINP</a></li>
+          </ul>
+        </nav>
+
+        <nav id="filiere-pt" class="branch-card" aria-label="Filière PT">
+          <div class="branch-head">
+            <h3>PT</h3>
+            <span class="branch-label">Maths / Sciences industrielles</span>
+          </div>
+          <ul class="branch-links">
+            <li><a href="concours/pt/ccinp.html">CCINP</a></li>
+            <li><a href="concours/pt/e3a-polytech.html">e3a-Polytech</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-note">
+        Architecture statique prête à être alimentée avec de vraies pages de corrigés.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const searchInput = document.getElementById("search-input");
+    const resultsList = document.getElementById("results-list");
+    const items = Array.from(resultsList.querySelectorAll(".results-item"));
+    const resultCount = document.getElementById("result-count");
+    const emptyState = document.getElementById("empty-state");
+
+    const normalizeText = (value) =>
+      value
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .trim();
+
+    function updateResults() {
+      const query = normalizeText(searchInput.value);
+      let visibleCount = 0;
+
+      items.forEach((item) => {
+        const haystack = normalizeText(item.dataset.search || item.textContent);
+        const match = query === "" || haystack.includes(query);
+
+        item.hidden = !match;
+
+        if (match) {
+          visibleCount += 1;
+        }
+      });
+
+      resultCount.textContent = `${visibleCount} résultat${visibleCount > 1 ? "s" : ""}`;
+      emptyState.style.display = visibleCount === 0 ? "block" : "none";
+    }
+
+    searchInput.addEventListener("input", updateResults);
+    updateResults();
+  </script>
+</body>
+</html>
